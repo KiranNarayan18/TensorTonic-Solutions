@@ -10,6 +10,7 @@ def gaussian_kernel(size: int, sigma: float) -> list:
 
     d = 2 * math.pow(sigma, 2)
     g_list = []
+    t = 0
     for i in range(size):
         x = i-center
         row = []
@@ -18,11 +19,11 @@ def gaussian_kernel(size: int, sigma: float) -> list:
 
             g = math.exp(-((x**2+y**2) / d))
             # g = g / (d * math.pi)
-
+            t += g
             row.append(g)
 
         g_list.append(row)
 
     g = np.asarray(g_list)
 
-    return g / sum(sum(g))
+    return g / t
