@@ -1,5 +1,4 @@
 import math
-import numpy as np
 
 def gaussian_kernel(size: int, sigma: float) -> list:
     """
