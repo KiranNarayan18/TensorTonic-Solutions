@@ -17,7 +17,7 @@ def gaussian_kernel(size: int, sigma: float) -> list:
             y = j-center
 
             g = math.exp(-((x**2+y**2) / d))
-            g = g / (d * math.pi)
+            # g = g / (d * math.pi)
 
             row.append(g)
 
