@@ -11,5 +11,5 @@ def dense_layer_forward(inputs: torch.Tensor, weight_matrix: torch.Tensor, biase
     a = weight_matrix @ inputs + biases
 
     if nonlinear:
-        return torch.nn.functional.tanh(a)
+        return torch.tanh(a)
     return a
