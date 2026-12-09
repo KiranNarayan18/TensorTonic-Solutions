@@ -4,9 +4,9 @@ def dense_layer_forward(inputs: torch.Tensor, weight_matrix: torch.Tensor, biase
     """
     Returns an output vector in neuron order, preserving input dtype and device.
     """
-    inputs = torch.tensor(inputs)
-    weight_matrix = torch.tensor(weight_matrix)
-    biases = torch.tensor(biases)
+    # inputs = torch.tensor(inputs)
+    # weight_matrix = torch.tensor(weight_matrix)
+    # biases = torch.tensor(biases)
 
     a = weight_matrix @ inputs + biases
 
