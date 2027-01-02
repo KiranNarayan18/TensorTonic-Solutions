@@ -12,12 +12,14 @@ def kfold_split(N: int, k: int, shuffle: bool = True, seed: int = 0) -> list:
     fold_sizes = np.full(k, N//k, dtype=int)
     fold_sizes[:N%k] += 1
 
-    folds = []
-    start = 0
-    for size in fold_sizes:
-        folds.append(indices[start:start + size])
-        start += size
-
+    # folds = []
+    # start = 0
+    # for size in fold_sizes:
+    #     folds.append(indices[start:start + size])
+    #     start += size
+    
+    folds = np.array_split(indices, k)
+    
     result = []
     for i in range(k):
         valid_idx = folds[i]
