@@ -9,8 +9,8 @@ def kfold_split(N: int, k: int, shuffle: bool = True, seed: int = 0) -> list:
 
     indices = rng.permutation(N) if shuffle else np.arange(N)
 
-    fold_sizes = np.full(k, N//k, dtype=int)
-    fold_sizes[:N%k] += 1
+    # fold_sizes = np.full(k, N//k, dtype=int)
+    # fold_sizes[:N%k] += 1
 
     # folds = []
     # start = 0
